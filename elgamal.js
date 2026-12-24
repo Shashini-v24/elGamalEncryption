@@ -1,6 +1,4 @@
 
-const crypto = require("crypto");
-
 const p = BigInt(
     "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F"
 );
